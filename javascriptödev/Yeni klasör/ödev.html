@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+<title>selam</title>
+<style>
+    .resim {
+        position :absolute ;
+        width: 100px;
+        height: 100px;
+    }
+    #resim1{ top:50px ; left:50px;}
+    #resim2{ top:50px ; left :150px;}
+    #resim3{ top:150px ; left: 50px ;}
+    #resim4{top:150px ; left: 150px; ;}
+    #buttongelsin{
+        display:none;
+        height:20px;
+        margin-top: 20px;
+        color: blue;}
+    #babanınbilgi {
+            display:none;
+            margin-top: 10px;
+        }
+    #anneninbilgi{display:none}
+    #erkekcocukbilgi{display:none}
+    #kızcocukbilgi {display:none}
+</style>
+</head>
+    <body>
+       <img id="resim1" class="resim" src="baba.png.png" alt="Resim 1">
+       <img id="resim2" class="resim" src="anne.png.png" alt="Resim 2">
+       <img id="resim3" class="resim" src="erkekcocuk.png.png" alt="Resim 3">
+       <img id="resim4" class="resim" src="kızcocuk.png.png" alt="Resim 4">
+       <button id="buttongelsin"class="metin">Devam et</button>
+       <div id="babanınbilgi" class="metin">baba
+       </div>
+       <div id="anneninbilgi"class="metin">anne</div>
+       <div id="erkekcocukbilgi"class="metin">erkekcocuk</div>
+       <div id="kızcocukbilgi"class="metin">kızçocuk</div>
+        </body>
+        <script>
+            / amac:resme dokununca bilgi göstersin /
+           const babaresmi= document.getElementById("resim1")
+           const anneresmi =document.getElementById("resim2")
+           const erkekcocukresmi=document.getElementById("resim3")
+           const kızcocukresmi=document.getElementById("resim4")
+           const resimler=document.querySelectorAll(".resim")
+           const buton= document.getElementById("buttongelsin")
+           const babanınbilgi=document.getElementById("babanınbilgi")
+           const anneninbilgi=document.getElementById("anneninbilgi")
+           const erkekcocukbilgi=document.getElementById("erkekcocukbilgi")
+           const kızcocukbilgi=document.getElementById("kızcocukbilgi")
+           const bilgiler=document.querySelectorAll(".metin")
+
+ 
+babaresmi.onclick = function () {resimler.forEach(r=> {r.style.display="none"})
+buton.style.display="block" ; babanınbilgi.style.display="block"}
+
+anneresmi.onclick=function () {resimler.forEach(r=> {r.style.display="none"})
+buton.style.display="block" ; anneninbilgi.style.display="block"}
+
+erkekcocukresmi.onclick=function () {resimler.forEach(r=> {r.style.display="none"})
+buton.style.display="block" ; erkekcocukbilgi.style.display="block"}
+
+kızcocukresmi.onclick=function () {resimler.forEach(r=> {r.style.display="none"})
+buton.style.display="block" ; kızcocukbilgi.style.display="block"}
+ 
+buton.onclick=function () {resimler.forEach(r=> {r.style.display="block"})
+bilgiler.forEach(r=> {r.style.display="none"});}
+
+
+</script>
+
+
